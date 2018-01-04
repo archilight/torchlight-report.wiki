@@ -14,8 +14,8 @@ To use:
 
 1. Download the latest plugin from the [releases] (https://github.com/archilight/torchlight-report/releases) area.
 2. Unpack the zip file and copy the folder to the plugins directory of the Archi installation.
-3. Open the example/archiservices.archimate model from the plugin directory
-4. Select File->Export->Model to Doc ... menu item
+3. Open the `example/archiservices.archimate` model from the plugin directory
+4. Select `File->Export->Model to Doc ...` menu item
 5. This should get the following dialog box:
 
 ![torchlight-report](https://raw.githubusercontent.com/archilight/torchlight-report/master/Images/torchlight-report-view.JPG)
