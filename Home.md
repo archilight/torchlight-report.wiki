@@ -7,8 +7,8 @@ The word documents are generated via a word template, which contains placeholder
 To use:
 
 1. Create a document with MS word (or use a existing template)
-2. Create placeholders in the word document for model content.  E.g.  ${modelname} would be replaced by the name of the archimate model.
-3. Run the archimate report plug via the File->Export->Model to Doc ... menu item
+2. Create placeholders in the word document for model content.  E.g. `${modelname}` would be replaced by the name of the archimate model.
+3. Run the archimate report plug via the `File->Export->Model to Doc ...` menu item
 
 ## Try it Out
 
