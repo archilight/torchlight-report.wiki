@@ -8,16 +8,29 @@ The template is created in Microsoft Word or other software that is can save a d
 
 ## Data Objects
 
-Torchlight-Report will replace names identified by `${...}` with the content of the model.  The variable name is identified by the model properties section of the model view.
+Torchlight-Report will replace names identified by `${<name>}` with the content of the model.  The variable `<name>` is identified by the model properties section of the model view.
 
-For example the model -
+For example the model 
 
-![torchlight-model](https://raw.githubusercontent.com/archilight/torchlight-report/master/Images/torchlight-modelobject.jpg)
+![torchlight-model](https://raw.githubusercontent.com/archilight/torchlight-report/master/Images/torchlight-model-object.jpg)
 
 would have following attributes: 
 * `name` attribute - `Example` 
 * `documentation` attribute - `Example view documentation`
 
+The variable name is defined by property `#name` as follows
+
+![torchlight-model](https://raw.githubusercontent.com/archilight/torchlight-report/master/Images/torchlight-model-prop.jpg)
+
+The template would have two field definitions -
+`
+${example.name}
+${example.documentation}
+`
+This would then generate 
+`
+Example
+Example view documentation
 
 ## Loops
 
