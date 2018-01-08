@@ -1,3 +1,5 @@
-[Home](./)
-Developers Guide
-Troubleshooting
+*[Home](./)
+*[Developers Guide](https://github.com/archilight/torchlight-report/wiki/Developers-Guide)
+** [Creating Templates](https://github.com/archilight/torchlight-report/wiki/Creating-Templates)
+** [Data Model](https://github.com/archilight/torchlight-report/wiki/Data-Model)
+*[Troubleshooting](https://github.com/archilight/torchlight-report/wiki/TroubleShooting)
