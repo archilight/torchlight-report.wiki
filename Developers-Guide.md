@@ -23,14 +23,16 @@ The variable name is defined by property `#name` as follows
 ![torchlight-model](https://raw.githubusercontent.com/archilight/torchlight-report/master/Images/torchlight-model-prop.jpg)
 
 The template would have two field definitions -
-`
+```
 ${example.name}
 ${example.documentation}
-`
+```
 This would then generate 
-`
+```
 Example
 Example view documentation
+```
+The full list of object model accessessible through Torchlight-reports is defined [here]
 
 ## Loops
 
