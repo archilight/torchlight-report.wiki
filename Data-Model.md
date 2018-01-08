@@ -16,7 +16,7 @@ The `<view>` object is set and controlled via Archi properties as follows:
 |Property|Description|
 |---|---|
 |`#name`|Defined the value of a `<view>` object|
-|`#element`| Restricts the list of element objects to those name by the value of `#element' for example `BusinessFunction` would only contain the `Business Function` objects contained in the view.|
+|`#element`| Restricts the list of element objects to those name by the value of `#element` for example `BusinessFunction` would only contain the `Business Function` objects contained in the view.|
 
 ## Image Object
 Torchlight report will output the contents of a view as .PNG image.  This can be automatically inserted via an image placeholder and bookmark in the template.
