@@ -32,11 +32,26 @@ This would then generate
 Example
 Example view documentation
 ```
-The full list of object model accessible through Torchlight-Reports is defined in [Data Model](Data-Model)
+The full list of the object model accessible through Torchlight-Reports is defined in [Data Model](Data-Model)
 
 ## Loops
+Loops for elements from the [`<view>`](Data-Model) object are managed by the loop directive of template engage
 
 ## Images
+
+Torchlight-report will insert a image of view into a document.  This is achieved by:
+* inserting a template image (which can be anything)
+* set the name for the image using the the Word Bookmark feature
+The name of the image/bookmark is set by the [`#image`](Data-Model) property.
+
+For example:
+```
+[#List (example.elements) as element]
+    $element.name
+    $element.documentation
+[/#list]
+```
+Would list all the elements contained in the view above.
  
 
 
