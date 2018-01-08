@@ -1,4 +1,4 @@
-This section defines the Archi data model than can be access from the template language.
+This section defines the Archi data model than can be access from the [template](Developers-Guide) language.
 
 ## View Object 
 
