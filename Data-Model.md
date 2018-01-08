@@ -2,7 +2,7 @@ This section defines the Archi data model than can be access from the template l
 
 ## View Object 
 
-The Archimate data model is access via properties set for a view.  This provides access to a `<view>` object, which has the following properties:
+The Archimate data model is accessed via properties set for a view.  This provides access to a `<view>` object, which has the following properties:
 
 |Property|Description|
 |---|---|
@@ -18,4 +18,11 @@ The `<view>` object is set and controlled via Archi properties as follows:
 |`#name`|Defined the value of a `<view>` object|
 |`#element`| Restricts the list of element objects to those name by the value of `#element' for example `BusinessFunction` would only contain the `Business Function` objects contained in the view.|
 
- 
+## Image Object
+Torchlight report will output the contents of a view as .PNG image.  This can be automatically inserted via an image placeholder and bookmark in the template.
+
+The image placeholder name is set via a Archi property as follows:
+
+|Property|Description|
+|---|---|
+|`#image`|Defined the value of a image bookmark used in the template|
