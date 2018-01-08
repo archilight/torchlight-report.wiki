@@ -4,7 +4,25 @@ This guide is intended to help developers create new Torchlight-report templates
 
 The template language uses the Apache [FreeMarker](https://freemarker.apache.org/) template engine.  Fields to be replaced are created using the markup language syntax.
 
-  
+The template is created in Microsoft Word or other software that is can save a docx.  The template language is embedded as Word Field Name.  This is explained further [here].
+
+## Data Objects
+
+Torchlight-Report will replace names identified by `${...}` with the content of the model.  The variable name is identified by the model properties section of the model view.
+
+For example the model -
+
+![torchlight-model](https://raw.githubusercontent.com/archilight/torchlight-report/master/Images/torchlight-modelobject.jpg)
+
+would have following attributes: 
+* `name` attribute - `Example` 
+* `documentation` attribute - `Example view documentation`
+
+
+## Loops
+
+## Images
+ 
 
 
  
