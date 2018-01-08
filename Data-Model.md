@@ -28,3 +28,7 @@ The image placeholder name is set via a Archi property as follows:
 |`#image`|Defined the value of a image bookmark used in the template|
 
 The images are sized to fit a width of `550` pixels. 
+
+## Error Handling
+
+The Torchlight-Report will report an error if a template contains a variable that is not defined in an archimate model.  To ignore these errors, the name can escapes with an `!` mark.  For example `example!` or `(example.name)!`.
