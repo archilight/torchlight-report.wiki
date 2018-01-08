@@ -35,7 +35,7 @@ Example view documentation
 The full list of the object model accessible through Torchlight-Reports is defined in [Data Model](Data-Model)
 
 ## Loops
-Loops for elements from the [`<view>`](Data-Model) object are managed by the loop directive of template engage
+Loops for elements from the [`<view>`](Data-Model) object are managed by the loop directive of template engine language.
 
 For example:
 ```
