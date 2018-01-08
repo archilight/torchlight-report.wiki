@@ -1,4 +1,4 @@
-This guide is intended to help developers create new Torchlight-report templates.  Torchlight-Report is a templating engine that will take a Archimate model in Archi, a template and generate an output document containing filling out the template with information from the model.   The purpose of the template is enable generate of different perspectives from an archimate model.
+This guide is intended to help developers create new Torchlight-Report templates.  Torchlight-Report is a templating engine that will take a Archimate model in Archi, a template and generate an output document containing filling out the template with information from the model.   The purpose of the template is enable generate of different perspectives from an archimate model.
 
 ![torchlight-model](https://raw.githubusercontent.com/archilight/torchlight-report/master/Images/torchlight-model.jpg)
 
@@ -32,7 +32,7 @@ This would then generate
 Example
 Example view documentation
 ```
-The full list of object model accessessible through Torchlight-reports is defined [here]
+The full list of object model accessible through Torchlight-Reports is defined [here]
 
 ## Loops
 
