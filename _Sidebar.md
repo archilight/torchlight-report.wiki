@@ -1,1 +1,3 @@
 [Home](./)
+Developers Guide
+Troubleshooting
