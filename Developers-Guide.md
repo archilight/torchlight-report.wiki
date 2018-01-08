@@ -32,7 +32,7 @@ This would then generate
 Example
 Example view documentation
 ```
-The full list of object model accessible through Torchlight-Reports is defined in[Data Model](Data-Model)
+The full list of object model accessible through Torchlight-Reports is defined in [Data Model](Data-Model)
 
 ## Loops
 
