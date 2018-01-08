@@ -26,3 +26,5 @@ The image placeholder name is set via a Archi property as follows:
 |Property|Description|
 |---|---|
 |`#image`|Defined the value of a image bookmark used in the template|
+
+The images are sized to fit a width of `550` pixels. 
